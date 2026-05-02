@@ -20,3 +20,5 @@ Esta guía explica cómo instalar y ejecutar el proyecto en tu entorno local.
 
 ```bash
 git clone https://github.com/hecsol94-oss/RHGR-BUILD-Proyecto-integrador.git
+
+### 2. Configurar la base de datos
