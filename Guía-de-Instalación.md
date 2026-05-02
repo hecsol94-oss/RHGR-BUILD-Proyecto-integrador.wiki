@@ -20,7 +20,16 @@ Esta guía explica cómo instalar y ejecutar el proyecto en tu entorno local.
 
 ```bash
 git clone https://github.com/hecsol94-oss/RHGR-BUILD-Proyecto-integrador.git
-
 ```
 
 ### 2. Configurar la base de datos
+
+* Abre MySQL Workbench.
+
+* Crea una base de datos llamada:
+
+```bash
+CREATE DATABASE edna_moda;
+```
+
+* Importa el archivo SQL incluido en /codigo/.
