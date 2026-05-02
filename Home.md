@@ -34,3 +34,5 @@ La aplicación permite:
 ## 📥 Enlaces rápidos
 
 👉 [Guía de Instalación](./Guia-de-Instalacion)
+
+![GitHub Logo](/img/logo.png
