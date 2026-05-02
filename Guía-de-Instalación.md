@@ -1,0 +1,22 @@
+# 🛠️ Guía de Instalación – Edna Moda Workshop
+
+Esta guía explica cómo instalar y ejecutar el proyecto en tu entorno local.
+
+---
+
+## 📋 Requisitos previos
+
+- **Java 17** o superior  
+- **MySQL 8**  
+- **Eclipse / IntelliJ**  
+- **Git**  
+- Conexión a Internet
+
+---
+
+## 📥 Instalación paso a paso
+
+### 1. Clonar el repositorio
+
+```bash
+git clone https://github.com/hecsol94-oss/RHGR-BUILD-Proyecto-integrador.git
