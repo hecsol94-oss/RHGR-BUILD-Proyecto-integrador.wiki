@@ -50,8 +50,8 @@ Contacta con los autores del proyecto o abre un **Issue** en GitHub.
 
 ## 👥 Autores
 
-- Rodrigo García Rodríguez (@rodrigogaro2007-a11y)  
-- **Rafael Nunes Resende (@rlzord)**  
+- **Rodrigo García Rodríguez (@rodrigogaro2007-a11y)**
+- **Rafael Nunes Resende (@rlzord)**
 - **Gabriel Martín Méndez (@gabrielmrt-ck)**
 - **Héctor Solís Morata (@hecsol94-oss)**
 
