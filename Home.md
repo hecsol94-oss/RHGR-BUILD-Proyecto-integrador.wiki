@@ -1,6 +1,6 @@
 # 🧵 Taller Edna Moda – Sistema de Gestión de Citas
 <p align= center>
-<img scr="github.com/hecsol94-oss/RHGR-BUILD-Proyecto-integrador/blob/main/codigo/Java_EdnaModa/img/LOGO%20RHGR_BUILD.png">
+<img scr="https://github.com/hecsol94-oss/RHGR-BUILD-Proyecto-integrador/blob/main/codigo/Java_EdnaModa/img/LOGO%20RHGR_BUILD.png">
 </p>
 ![logo](https://github.com/hecsol94-oss/RHGR-BUILD-Proyecto-integrador/blob/main/codigo/Java_EdnaModa/img/LOGO%20RHGR_BUILD.png)
 
