@@ -1,4 +1,6 @@
+### Instalación completada
 
+* Ya puedes comenzar a usar la aplicación.
 ---
 
 # ❓ **4. FAQ y Solución de Problemas**
