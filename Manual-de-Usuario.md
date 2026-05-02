@@ -1,4 +1,4 @@
-# 📘 Manual de Usuario – Edna Moda Workshop
+# 📘 Manual de Usuario – Taller Edna Moda
 
 Este manual explica cómo utilizar la aplicación desde el punto de vista del usuario final.
 
