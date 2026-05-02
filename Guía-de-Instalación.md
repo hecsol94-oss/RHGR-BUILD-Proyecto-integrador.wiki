@@ -1,4 +1,4 @@
-# 🛠️ Guía de Instalación – Edna Moda Workshop
+# 🛠️ Guía de Instalación – Taller Edna Moda
 
 Esta guía explica cómo instalar y ejecutar el proyecto en tu entorno local.
 
@@ -29,7 +29,7 @@ git clone https://github.com/hecsol94-oss/RHGR-BUILD-Proyecto-integrador.git
 * Crea una base de datos llamada:
 
 ```bash
-CREATE DATABASE edna_moda;
+CREATE DATABASE tallerednamoda;
 ```
 
 * Importa el archivo SQL incluido en /codigo/.
@@ -42,8 +42,8 @@ CREATE DATABASE edna_moda;
 DB_HOST=localhost
 DB_PORT=3306
 DB_USER=root
-DB_PASS=tu_contraseña
-DB_NAME=edna_moda
+DB_PASS=12345678
+DB_NAME=tallerednamoda
 ```
 
 ### 4. Importar el proyecto en Eclipse/IntelliJ
