@@ -34,7 +34,7 @@ CREATE DATABASE edna_moda;
 
 * Importa el archivo SQL incluido en /codigo/.
 
-### Configurar variables de entorno
+### 3. Configurar variables de entorno
 
 * Crea un archivo .env con:
 
@@ -45,3 +45,19 @@ DB_USER=root
 DB_PASS=tu_contraseña
 DB_NAME=edna_moda
 ```
+
+### 4. Importar el proyecto en Eclipse/IntelliJ
+
+* Archivo → Importar → Proyecto Maven/Java existente
+
+* Espera a que se descarguen las dependencias
+
+### 5. Ejecutar la aplicación
+
+* Ejecuta la clase principal:
+
+```bash
+src/main/java/Main.java
+````
+
+* Si todo está correcto, verás la pantalla de inicio.
