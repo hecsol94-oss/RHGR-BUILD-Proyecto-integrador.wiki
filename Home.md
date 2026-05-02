@@ -35,4 +35,4 @@ La aplicación permite:
 
 👉 [Guía de Instalación](./Guia-de-Instalacion)
 
-![GitHub Logo](/img/logo.png
+![GitHub Logo](/img/logo.png)
