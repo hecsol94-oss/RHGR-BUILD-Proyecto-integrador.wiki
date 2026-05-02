@@ -33,3 +33,15 @@ CREATE DATABASE edna_moda;
 ```
 
 * Importa el archivo SQL incluido en /codigo/.
+
+### Configurar variables de entorno
+
+* Crea un archivo .env con:
+
+```bash
+DB_HOST=localhost
+DB_PORT=3306
+DB_USER=root
+DB_PASS=tu_contraseña
+DB_NAME=edna_moda
+```
