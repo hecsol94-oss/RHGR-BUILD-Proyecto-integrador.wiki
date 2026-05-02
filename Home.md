@@ -1,6 +1,6 @@
 # 🧵 Taller Edna Moda – Sistema de Gestión de Citas
 
-![GitHub Logo](/codigo/img/LOGO RHGR_BUILD.png)
+![GitHub Logo](/codigo/Java_EdnaModa/img/LOGO RHGR_BUILD.png)
 
 Bienvenido a la Wiki oficial del proyecto **Taller Edna Moda**, una aplicación desarrollada en Java con arquitectura MVC para gestionar clientes, empleados, trajes y citas dentro del taller de la icónica diseñadora de superhéroes.
 
