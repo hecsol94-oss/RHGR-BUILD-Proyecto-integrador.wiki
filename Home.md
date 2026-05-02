@@ -35,4 +35,4 @@ La aplicación permite:
 
 👉 [Guía de Instalación](./Guia-de-Instalacion)
 
-![GitHub Logo](/img/LOGO RHGR_BUILD.png)
+![GitHub Logo](/codigo/img/LOGO RHGR_BUILD.png)
