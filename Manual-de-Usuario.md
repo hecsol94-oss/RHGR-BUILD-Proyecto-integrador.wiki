@@ -50,7 +50,6 @@ Cada módulo permite realizar operaciones CRUD según el rol del usuario.
 
 ## 🖼️ Capturas de pantalla
 
-> Inserta aquí tus imágenes reales cuando las tengas:
 
 <img width="287" height="425" alt="{19DD28AD-6AED-45AF-A79E-4DF34BCF7200}" src="https://github.com/user-attachments/assets/21a62c98-8b94-4acf-a45f-b1202e1cde7f" />
 <img width="1280" height="763" alt="{560217BB-C23F-47F4-8E1D-5B1D16B05CF3}" src="https://github.com/user-attachments/assets/f746a7bd-d776-431c-9c34-ef958c718468" />
