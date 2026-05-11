@@ -92,7 +92,7 @@ Hasta 2 aprendices
 <img width="224" height="238" alt="{FBF21B0B-6367-409B-BCFC-314B39BDD7B4}" src="https://github.com/user-attachments/assets/868360a0-6361-4dec-ac75-8f6f01ef13d6" />
 
 
-⚠ Validaciones importantes
+Validaciones importantes
 El sistema no permite:
 Fechas anteriores a hoy
 Horas pasadas si la cita es hoy
@@ -142,7 +142,7 @@ Nombre
 Estado
 
 Eliminar traje
-⚠ Importante:
+Importante:
 Si se elimina un traje, se eliminan también citas asociadas
 
 <img width="260" height="229" alt="{58CD761F-495E-4AEA-8603-E2C91DFEE38B}" src="https://github.com/user-attachments/assets/f59cff61-5c0c-4715-83e4-7e3669b0c993" />
