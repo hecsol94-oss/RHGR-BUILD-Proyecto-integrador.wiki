@@ -15,7 +15,6 @@ La aplicación permite:
 - Gestión completa de **clientes**, **empleados**, **trajes** y **citas**.  
 - Control de roles: *Aprendiz*, *Oficial* y *Maestro*.  
 - Aplicación de reglas de negocio reales:  
-  - ❗ Héroes y villanos no pueden tener citas con menos de **1 hora de diferencia**.  
   - 👥 Máximo **2 aprendices** por cita.  
 - Interfaz intuitiva y validaciones integradas.
 
