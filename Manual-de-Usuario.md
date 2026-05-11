@@ -42,8 +42,6 @@ Cada módulo permite realizar operaciones CRUD según el rol del usuario.
    - Descripción  
 3. Pulsa **Crear cita**.
 
-💡 *Consejo:* Si el cliente es héroe o villano, el sistema validará automáticamente la regla de 1 hora.
-
 ⚠️ *Restricción:* No se pueden asignar más de **2 aprendices** a una cita.
 
 ---
