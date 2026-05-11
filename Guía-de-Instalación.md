@@ -48,7 +48,7 @@ DB_NAME=tallerednamoda
 
 ### 4. Importar el proyecto en Eclipse/IntelliJ
 
-* Archivo → Importar → Proyecto Maven/Java existente
+* Archivo → Importar → Proyecto /Java existente
 
 * Espera a que se descarguen las dependencias
 
