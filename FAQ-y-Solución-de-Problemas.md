@@ -28,19 +28,8 @@ Posibles causas:
 
 Esto ocurre cuando:
 
-- Ya tiene una cita en esa hora  
 - El horario está fuera de rango  
 - El empleado no pertenece al rol adecuado
-
----
-
-## ❗ Error: "Conflicto entre héroes y villanos"
-
-La aplicación aplica la regla:
-
-> “Debe haber al menos 1 hora entre citas de héroes y villanos.”
-
-Revisa la agenda antes de crear la cita.
 
 ---
 
