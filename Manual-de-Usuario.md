@@ -71,8 +71,8 @@ Cada módulo permite realizar operaciones CRUD según el rol del usuario.
 
 | Rol | Permisos |
 |-----|----------|
-| **Aprendiz** | Consultar citas, ver clientes |
-| **Oficial** | Crear citas, gestionar clientes |
+| **Aprendiz** | Consultar sus citas |
+| **Oficial** | Crear sus citas, ver clientes, talleres y citas (todas las demas)|
 | **Maestro** | Acceso total |
 
 ---
